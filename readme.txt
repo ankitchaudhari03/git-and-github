@@ -1,3 +1,6 @@
+This is the Dashboard feature branch.
+Added Dashboard page details here
+
 What is Git?
 Git is a popular version control system.
 
